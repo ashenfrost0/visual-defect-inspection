@@ -1,0 +1,117 @@
+{
+  "seed": 41,
+  "best_epoch": 9,
+  "training_examples": 768,
+  "validation_examples": 192,
+  "test_examples": 192,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.1605180154244106,
+      "validation_macro_f1": 0.2257142812013626
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6995213081439337,
+      "validation_macro_f1": 0.33884501457214355
+    },
+    {
+      "epoch": 3,
+      "loss": 0.4543781454364459,
+      "validation_macro_f1": 0.8223877549171448
+    },
+    {
+      "epoch": 4,
+      "loss": 0.33696911484003067,
+      "validation_macro_f1": 0.7602606415748596
+    },
+    {
+      "epoch": 5,
+      "loss": 0.24186485757430395,
+      "validation_macro_f1": 0.894652247428894
+    },
+    {
+      "epoch": 6,
+      "loss": 0.20250267473359904,
+      "validation_macro_f1": 0.9066949486732483
+    },
+    {
+      "epoch": 7,
+      "loss": 0.17446975378940502,
+      "validation_macro_f1": 0.9166008234024048
+    },
+    {
+      "epoch": 8,
+      "loss": 0.1172498910066982,
+      "validation_macro_f1": 0.8892539143562317
+    },
+    {
+      "epoch": 9,
+      "loss": 0.08911145354310672,
+      "validation_macro_f1": 0.9739549160003662
+    },
+    {
+      "epoch": 10,
+      "loss": 0.08941936795599759,
+      "validation_macro_f1": 0.9738875031471252
+    }
+  ],
+  "held_out_test": {
+    "accuracy": 0.9791666865348816,
+    "macro_f1": 0.9791643619537354,
+    "class_order": [
+      "clean",
+      "scratch",
+      "pitting",
+      "contamination"
+    ],
+    "confusion_matrix": [
+      [
+        48,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        46,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        47,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        47
+      ]
+    ],
+    "per_class": {
+      "clean": {
+        "precision": 0.9795918464660645,
+        "recall": 1.0,
+        "f1": 0.9896907210350037
+      },
+      "scratch": {
+        "precision": 0.978723406791687,
+        "recall": 0.9583333134651184,
+        "f1": 0.9684209823608398
+      },
+      "pitting": {
+        "precision": 0.9591836929321289,
+        "recall": 0.9791666865348816,
+        "f1": 0.969072163105011
+      },
+      "contamination": {
+        "precision": 1.0,
+        "recall": 0.9791666865348816,
+        "f1": 0.9894736409187317
+      }
+    }
+  }
+}
